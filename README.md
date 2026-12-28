@@ -1,5 +1,7 @@
 # X4 Tether builds
 
+> This is an unofficial fan project. It is not affiliated with, endorsed, or supported by Egosoft. Third-party licences are in THIRD_PARTY_NOTICES.txt inside the zip.
+
 Builds of X4 Tether, a co-op multiplayer mod for X4: Foundations 9.00 (Windows, Steam). The source is not public.
 
 **Download:** [x4tether.zip](https://github.com/h34tsink/x4tether-releases/releases/latest/download/x4tether.zip) from the [latest release](https://github.com/h34tsink/x4tether-releases/releases/latest). It is updated with every change.
